@@ -20,7 +20,7 @@ EOT
         contains(["Bitbucket", "Dropbox", "GitHub", "OneDrive"], v.type)
       )
     ])
-    error_message = "must be one of: Bitbucket, Dropbox, GitHub, OneDrive"
+    error_message = "must be one of: \"Bitbucket\", \"Dropbox\", \"GitHub\", \"OneDrive\""
   }
 }
 
